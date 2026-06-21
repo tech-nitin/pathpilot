@@ -2,7 +2,7 @@ import { Mail } from "lucide-react";
 
 export default function Footer() {
   return (
-    <footer className="mt-32 border-t border-white/10">
+    <footer id="footer" className="mt-32 border-t border-white/10">
       <div className="mx-auto max-w-7xl px-6 py-12">
         <div className="flex flex-col gap-10 md:flex-row md:justify-between">
           {/* Left */}
@@ -22,22 +22,54 @@ export default function Footer() {
             <p className="font-semibold">Nitin Rathore</p>
 
             <div className="flex items-center gap-2 text-gray-400">
-              <Mail size={16} />
 
               <a
-href="mailto:nitinrathore56654@gmail.com"
+  href="mailto:nitinrathore56654@gmail.com"
+  className="
+  inline-flex
 
-className="
-text-gray-400
+  items-center
 
-hover:text-violet-400
+  gap-2
 
-transition
-"
+  rounded-xl
+
+  border
+
+  border-white/10
+
+  px-4
+
+  py-2
+
+  transition-all
+
+  duration-300
+
+  hover:border-violet-500
+
+  hover:bg-white/5
+  "
 >
 
-nitinrathore56654@gmail.com
+  <Mail size={18} />
 
+  <span>nitinrathore56654@gmail.com</span>
+
+</a>
+
+{/* <a
+  href="mailto:nitinrathore56654@gmail.com"
+  target="_blank"
+>
+  Email Me
+</a> */}
+
+<a
+  href="https://github.com/tech-nitin"
+  target="_blank"
+>
+  GitHub
 </a>
             </div>
           </div>
